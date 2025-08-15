@@ -3,8 +3,9 @@
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
-import { Menu, UtensilsCrossed } from 'lucide-react';
+import { Menu } from 'lucide-react';
 import React from 'react';
+import Image from 'next/image';
 
 const navLinks = [
   { href: '#about', label: 'About Us' },
@@ -38,7 +39,7 @@ const Header = () => {
     >
       <div className="container mx-auto flex h-16 items-center justify-between px-4 md:px-6">
         <Link href="/" className="flex items-center gap-2">
-          <UtensilsCrossed className="h-6 w-6 text-primary" />
+          <Image src="/logo.jpg" alt="Riziki Events Logo" width={32} height={32} className="h-8 w-8" />
           <span className="font-headline text-xl font-bold text-foreground">Riziki Events</span>
         </Link>
         <nav className="hidden items-center gap-6 md:flex">
@@ -68,7 +69,7 @@ const Header = () => {
             <SheetContent side="right">
               <div className="flex flex-col gap-6 p-6">
                 <Link href="/" className="flex items-center gap-2" onClick={handleLinkClick}>
-                  <UtensilsCrossed className="h-6 w-6 text-primary" />
+                  <Image src="/logo.jpg" alt="Riziki Events Logo" width={32} height={32} className="h-8 w-8" />
                   <span className="font-headline text-xl font-bold">Riziki Events</span>
                 </Link>
                 <nav className="flex flex-col gap-4">
