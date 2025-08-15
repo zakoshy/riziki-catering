@@ -34,9 +34,8 @@ const Hero = () => {
                 <Image
                   src={image.src}
                   alt={image.alt}
-                  layout="fill"
+                  fill
                   objectFit="cover"
-                  className="brightness-50"
                   data-ai-hint={image.hint}
                   priority={index === 0}
                 />
@@ -46,7 +45,7 @@ const Hero = () => {
         </CarouselContent>
       </Carousel>
 
-      <div className="absolute inset-0 z-10 bg-gradient-to-t from-black/30 to-transparent"></div>
+      <div className="absolute inset-0 z-10 bg-gradient-to-t from-black/60 to-transparent"></div>
       <div className="container relative z-20 mx-auto flex h-full flex-col items-center justify-center text-center text-primary-foreground">
         <h1 className="font-headline text-4xl font-bold sm:text-5xl md:text-6xl lg:text-7xl">
           Delicious Moments, Unforgettable Events
@@ -54,7 +53,7 @@ const Hero = () => {
         <p className="mt-4 max-w-2xl font-body text-lg md:text-xl">
           Experience the taste of excellence with Riziki Catering. We bring passion, flavor, and professional service to every event in Kisii County and beyond.
         </p>
-        <Button asChild size="lg" className="mt-8 bg-accent text-accent-foreground hover:bg-accent/90">
+        <Button asChild size="lg" className="mt-8 bg-primary text-primary-foreground hover:bg-primary/90">
           <Link href="#contact">Book Us Now</Link>
         </Button>
       </div>
