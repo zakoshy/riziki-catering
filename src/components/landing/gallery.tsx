@@ -1,15 +1,31 @@
-import Image from 'next/image';
+'use client';
 
-const galleryImages = [
-  { src: 'https://placehold.co/600x400.png', alt: 'Wedding reception catering', hint: 'wedding food' },
-  { src: 'https://placehold.co/600x400.png', alt: 'Corporate event buffet', hint: 'corporate event' },
-  { src: 'https://placehold.co/600x400.png', alt: 'Birthday party food spread', hint: 'party food' },
-  { src: 'https://placehold.co/600x400.png', alt: 'Beautifully plated dish', hint: 'event catering' },
-  { src: 'https://placehold.co/600x400.png', alt: 'Guests enjoying food', hint: 'happy guests' },
-  { src: 'https://placehold.co/600x400.png', alt: 'Outdoor event setup', hint: 'outdoor catering' },
+import Image from 'next/image';
+import { useState } from 'react';
+import { Button } from '@/components/ui/button';
+
+const allGalleryImages = [
+  // Prioritized images (not used in hero or about)
+  { src: '/riziki1.jpg', alt: 'A close up of a plated dish', hint: 'plated dish' },
+  { src: '/riziki2.jpg', alt: 'A buffet spread for an event', hint: 'buffet spread' },
+  { src: '/riziki5.jpg', alt: 'Catering staff serving food', hint: 'serving food' },
+  { src: '/riziki6.jpg', alt: 'An outdoor catering setup', hint: 'outdoor setup' },
+  // Other images
+  { src: '/food1.jpg', alt: 'A delicious Kenyan dish', hint: 'kenyan food' },
+  { src: '/riziki0.jpg', alt: 'A delicious spread of catered food', hint: 'catering spread' },
+  { src: '/riziki3.jpg', alt: 'A close-up of a plated meal', hint: 'plated meal' },
+  { src: '/riziki4.jpg', alt: 'Guests enjoying a catered event', hint: 'event guests' },
 ];
 
+const INITIAL_VISIBLE_IMAGES = 6;
+
 const Gallery = () => {
+  const [visibleImages, setVisibleImages] = useState(INITIAL_VISIBLE_IMAGES);
+
+  const showMoreImages = () => {
+    setVisibleImages(allGalleryImages.length);
+  };
+
   return (
     <section id="gallery">
       <div className="container mx-auto px-4 md:px-6">
@@ -20,7 +36,7 @@ const Gallery = () => {
           </p>
         </div>
         <div className="mx-auto mt-12 grid grid-cols-2 gap-4 md:grid-cols-3">
-          {galleryImages.map((image, index) => (
+          {allGalleryImages.slice(0, visibleImages).map((image, index) => (
             <div key={index} className="group relative overflow-hidden rounded-lg">
               <Image
                 src={image.src}
@@ -34,6 +50,11 @@ const Gallery = () => {
             </div>
           ))}
         </div>
+        {visibleImages < allGalleryImages.length && (
+          <div className="mt-8 flex justify-center">
+            <Button onClick={showMoreImages}>View More</Button>
+          </div>
+        )}
       </div>
     </section>
   );
