@@ -46,7 +46,7 @@ const Contact = () => {
                 </div>
                 <div className="space-y-2">
                   <Label htmlFor="phone">Phone Number</Label>
-                  <Input id="phone" placeholder="+254 712 345 678" />
+                  <Input id="phone" placeholder="+254 797 119 986" />
                 </div>
                 <div className="space-y-2">
                   <Label htmlFor="message">Event Details</Label>
@@ -60,15 +60,15 @@ const Contact = () => {
             <div className="space-y-4">
               <h3 className="font-headline text-2xl font-bold">Contact Information</h3>
               <div className="space-y-2 text-muted-foreground">
-                <a href="tel:+254712345678" className="flex items-center gap-2 transition-colors hover:text-primary">
+                <a href="tel:+254797119986" className="flex items-center gap-2 transition-colors hover:text-primary">
                   <Phone className="h-5 w-5" />
-                  <span>+254 712 345 678</span>
+                  <span>+254 797 119 986</span>
                 </a>
                 <a href="mailto:booking@riziki.co.ke" className="flex items-center gap-2 transition-colors hover:text-primary">
                   <Mail className="h-5 w-5" />
                   <span>booking@riziki.co.ke</span>
                 </a>
-                <a href="https://wa.me/254712345678" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 transition-colors hover:text-primary">
+                <a href="https://wa.me/254797119986" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 transition-colors hover:text-primary">
                   <WhatsAppIcon className="h-5 w-5" />
                   <span>Chat with us on WhatsApp</span>
                 </a>
