@@ -18,12 +18,12 @@ const About = () => {
           </div>
           <div className="flex justify-center">
             <Image
-              src="https://placehold.co/600x600.png"
-              alt="The founder of Riziki Catering"
+              src="/food1.jpg"
+              alt="A delicious dish from Riziki Catering"
               width={600}
               height={600}
               className="overflow-hidden rounded-xl object-cover shadow-xl"
-              data-ai-hint="kenyan chef"
+              data-ai-hint="kenyan food"
             />
           </div>
         </div>
