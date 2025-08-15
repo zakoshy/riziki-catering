@@ -1,26 +1,29 @@
-import Image from 'next/image';
-import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
+import { Card, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 
 const menuItems = [
   {
     name: 'Pilau ya Kuku',
     description: 'Aromatic spiced rice cooked with tender chicken, a true coastal classic.',
-    image: { src: 'https://placehold.co/600x400.png', hint: 'kenyan food' },
   },
   {
     name: 'Nyama Choma Platter',
     description: 'Succulent grilled goat meat, served with kachumbari salad and ugali.',
-    image: { src: 'https://placehold.co/600x400.png', hint: 'african cuisine' },
   },
   {
     name: 'Chapati & Beef Stew',
     description: 'Soft, flaky flatbread paired with a rich and hearty slow-cooked beef stew.',
-    image: { src: 'https://placehold.co/600x400.png', hint: 'catering dish' },
   },
   {
     name: 'Samaki wa Kupaka',
     description: 'Grilled fish smothered in a creamy, tangy coconut and tamarind sauce.',
-    image: { src: 'https://placehold.co/600x400.png', hint: 'grilled fish' },
+  },
+  {
+    name: 'Mukimo & Kienyeji Chicken',
+    description: 'Traditional mashed potatoes with maize and greens, served with free-range chicken.',
+  },
+  {
+    name: 'Githeri Special',
+    description: 'A hearty mix of maize and beans, elevated with fresh vegetables and spices.',
   },
 ];
 
@@ -34,28 +37,13 @@ const Menu = () => {
             A taste of our most beloved dishes, crafted with fresh, local ingredients and a passion for flavor.
           </p>
         </div>
-        <div className="mx-auto mt-12 grid grid-cols-1 gap-8 md:grid-cols-2">
+        <div className="mx-auto mt-12 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
           {menuItems.map((item) => (
-            <Card key={item.name} className="overflow-hidden">
-              <div className="grid md:grid-cols-2">
-                <div className="relative h-64 w-full md:h-auto">
-                  <Image
-                    src={item.image.src}
-                    alt={item.name}
-                    layout="fill"
-                    objectFit="cover"
-                    data-ai-hint={item.image.hint}
-                  />
-                </div>
-                <div className="flex flex-col justify-center">
-                  <CardHeader>
-                    <CardTitle className="font-headline text-2xl">{item.name}</CardTitle>
-                  </CardHeader>
-                  <CardContent>
-                    <CardDescription>{item.description}</CardDescription>
-                  </CardContent>
-                </div>
-              </div>
+            <Card key={item.name} className="flex flex-col">
+              <CardHeader>
+                <CardTitle className="font-headline text-2xl">{item.name}</CardTitle>
+                <CardDescription>{item.description}</CardDescription>
+              </CardHeader>
             </Card>
           ))}
         </div>
