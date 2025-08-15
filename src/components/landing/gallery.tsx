@@ -9,7 +9,6 @@ const allGalleryImages = [
   { src: '/riziki1.jpg', alt: 'A close up of a plated dish', hint: 'plated dish' },
   { src: '/osho1.jpg', alt: 'A buffet spread for an event', hint: 'buffet spread' },
   { src: '/osho2.jpg', alt: 'Catering staff serving food', hint: 'serving food' },
-  { src: '/riziki6.jpg', alt: 'An outdoor catering setup', hint: 'outdoor setup' },
   // Other images
   { src: '/food1.jpg', alt: 'A delicious Kenyan dish', hint: 'kenyan food' },
   { src: '/riziki0.jpg', alt: 'A delicious spread of catered food', hint: 'catering spread' },
