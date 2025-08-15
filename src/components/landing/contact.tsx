@@ -6,7 +6,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { useToast } from "@/hooks/use-toast";
-import { Phone, Mail } from "lucide-react";
+import { Phone, Mail, MapPin } from "lucide-react";
 import Link from "next/link";
 import WhatsAppIcon from "../icons/whatsapp-icon";
 
@@ -89,6 +89,12 @@ const Contact = () => {
                   title="Riziki Catering Location"
                 ></iframe>
               </div>
+              <Button asChild variant="outline" className="w-full">
+                <a href="https://www.google.com/maps/dir/?api=1&destination=Kisii" target="_blank" rel="noopener noreferrer">
+                  <MapPin className="mr-2 h-5 w-5" />
+                  Get Directions
+                </a>
+              </Button>
             </div>
           </div>
         </div>
