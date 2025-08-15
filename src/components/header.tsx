@@ -38,11 +38,11 @@ const Header = () => {
       }`}
     >
       <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
-        <Link href="/" className="flex items-center gap-2">
-          <Image src="/logo.jpg" alt="Riziki Events Logo" width={48} height={48} className="h-12 w-12" />
+        <Link href="/" className="flex shrink-0 items-center gap-2">
+          <Image src="/logo.jpg" alt="Riziki Events Logo" width={56} height={56} className="h-14 w-14" />
           <span className="font-headline text-xl font-bold text-foreground">Riziki Events</span>
         </Link>
-        <nav className="hidden items-center gap-6 md:flex">
+        <nav className="hidden flex-1 items-center justify-center gap-6 md:flex">
           {navLinks.map((link) => (
             <Link
               key={link.href}
@@ -53,7 +53,7 @@ const Header = () => {
             </Link>
           ))}
         </nav>
-        <div className="hidden items-center gap-4 md:flex">
+        <div className="hidden shrink-0 items-center gap-4 md:flex">
           <Button asChild>
             <Link href="#contact">Book Us Now</Link>
           </Button>
