@@ -8,11 +8,11 @@ import React from 'react';
 import Image from 'next/image';
 
 const navLinks = [
-  { href: '#about', label: 'About Us' },
-  { href: '#services', label: 'Services' },
   { href: '#menu', label: 'Menu' },
+  { href: '#services', label: 'Services' },
   { href: '#gallery', label: 'Gallery' },
   { href: '#contact', label: 'Contact' },
+  { href: '#about', label: 'About Us' },
 ];
 
 const Header = () => {
