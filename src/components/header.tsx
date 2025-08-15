@@ -39,8 +39,8 @@ const Header = () => {
     >
       <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
         <Link href="/" className="flex shrink-0 items-center gap-2">
-          <Image src="/logo.jpg" alt="Riziki Events Logo" width={56} height={56} className="h-14 w-14" />
-          <span className="font-headline text-xl font-bold text-foreground">Riziki Events</span>
+          <Image src="/logo.jpg" alt="Riziki Caterers Logo" width={56} height={56} className="h-14 w-14" />
+          <span className="font-headline text-xl font-bold text-foreground">Riziki Caterers</span>
         </Link>
         <nav className="hidden flex-1 items-center justify-center gap-6 md:flex">
           {navLinks.map((link) => (
@@ -69,8 +69,8 @@ const Header = () => {
             <SheetContent side="right">
               <div className="flex flex-col gap-6 p-6">
                 <Link href="/" className="flex items-center gap-2" onClick={handleLinkClick}>
-                  <Image src="/logo.jpg" alt="Riziki Events Logo" width={40} height={40} className="h-10 w-10" />
-                  <span className="font-headline text-xl font-bold">Riziki Events</span>
+                  <Image src="/logo.jpg" alt="Riziki Caterers Logo" width={40} height={40} className="h-10 w-10" />
+                  <span className="font-headline text-xl font-bold">Riziki Caterers</span>
                 </Link>
                 <nav className="flex flex-col gap-4">
                   {navLinks.map((link) => (

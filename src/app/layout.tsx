@@ -3,7 +3,7 @@ import './globals.css';
 import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
-  title: 'Riziki Events',
+  title: 'Riziki Caterers',
   description: 'Delicious Moments, Unforgettable Events. High-rated catering company in Kisii County, Kenya.',
 };
 
