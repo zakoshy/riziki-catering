@@ -37,9 +37,9 @@ const Header = () => {
         isScrolled ? 'bg-background/80 shadow-md backdrop-blur-sm' : 'bg-transparent'
       }`}
     >
-      <div className="container mx-auto flex h-16 items-center justify-between px-4 md:px-6">
+      <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
         <Link href="/" className="flex items-center gap-2">
-          <Image src="/logo.jpg" alt="Riziki Events Logo" width={32} height={32} className="h-8 w-8" />
+          <Image src="/logo.jpg" alt="Riziki Events Logo" width={48} height={48} className="h-12 w-12" />
           <span className="font-headline text-xl font-bold text-foreground">Riziki Events</span>
         </Link>
         <nav className="hidden items-center gap-6 md:flex">
@@ -69,7 +69,7 @@ const Header = () => {
             <SheetContent side="right">
               <div className="flex flex-col gap-6 p-6">
                 <Link href="/" className="flex items-center gap-2" onClick={handleLinkClick}>
-                  <Image src="/logo.jpg" alt="Riziki Events Logo" width={32} height={32} className="h-8 w-8" />
+                  <Image src="/logo.jpg" alt="Riziki Events Logo" width={40} height={40} className="h-10 w-10" />
                   <span className="font-headline text-xl font-bold">Riziki Events</span>
                 </Link>
                 <nav className="flex flex-col gap-4">
