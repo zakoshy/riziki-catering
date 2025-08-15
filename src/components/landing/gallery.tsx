@@ -14,7 +14,6 @@ const allGalleryImages = [
   { src: '/food1.jpg', alt: 'A delicious Kenyan dish', hint: 'kenyan food' },
   { src: '/riziki0.jpg', alt: 'A delicious spread of catered food', hint: 'catering spread' },
   { src: '/riziki3.jpg', alt: 'A close-up of a plated meal', hint: 'plated meal' },
-  { src: '/riziki4.jpg', alt: 'Guests enjoying a catered event', hint: 'event guests' },
 ];
 
 const INITIAL_VISIBLE_IMAGES = 6;
