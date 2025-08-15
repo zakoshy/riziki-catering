@@ -7,8 +7,8 @@ import { Button } from '@/components/ui/button';
 const allGalleryImages = [
   // Prioritized images (not used in hero or about)
   { src: '/riziki1.jpg', alt: 'A close up of a plated dish', hint: 'plated dish' },
-  { src: '/riziki2.jpg', alt: 'A buffet spread for an event', hint: 'buffet spread' },
-  { src: '/riziki5.jpg', alt: 'Catering staff serving food', hint: 'serving food' },
+  { src: '/osho1.jpg', alt: 'A buffet spread for an event', hint: 'buffet spread' },
+  { src: '/osho2.jpg', alt: 'Catering staff serving food', hint: 'serving food' },
   { src: '/riziki6.jpg', alt: 'An outdoor catering setup', hint: 'outdoor setup' },
   // Other images
   { src: '/food1.jpg', alt: 'A delicious Kenyan dish', hint: 'kenyan food' },
